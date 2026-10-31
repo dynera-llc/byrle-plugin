@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Cellaronomy": {
+      "type": "http",
+      "url": "https://app.cellaronomy.com/mcp"
+    }
+  }
+}

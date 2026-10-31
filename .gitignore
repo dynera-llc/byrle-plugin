@@ -1,0 +1,9 @@
+# Nothing here should ever need real credentials; this is a backstop in case
+# a stray file lands in this directory by accident.
+.env
+.env.*
+*.pem
+*.key
+secrets*
+*credentials*
+.DS_Store
