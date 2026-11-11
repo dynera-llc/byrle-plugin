@@ -76,8 +76,8 @@ bottle names and quantities come from a test collection.
 ## Privacy and terms
 
 The plugin collects nothing. Everything you do through it is governed by Cellaronomy's
-[Privacy Policy](https://app.cellaronomy.com/privacy) and
-[Terms of Service](https://app.cellaronomy.com/terms).
+[privacy policy](https://app.cellaronomy.com/privacy) and
+[terms of service](https://app.cellaronomy.com/terms).
 
 ## Support
 

@@ -5,6 +5,11 @@ All notable changes to the Byrle plugin are documented here. Versions follow sem
 `.claude-plugin/`; changes elsewhere (CI, README wording, repository housekeeping) leave it unchanged.
 Every version bump gets a matching signed tag `vX.Y.Z` and a GitHub release, created when the version is pushed.
 
+## [1.1.4] - 2026-11-11
+
+- Manifest: adds the directory listing links `privacyPolicyUrl`, `termsOfServiceUrl`, `supportUrl`, and `documentationUrl`.
+  No change to skill behavior or the connector.
+
 ## [1.1.3] - 2026-10-21
 
 - Housekeeping only: no change to skill behavior or the connector. First release in the repository's public release history.
