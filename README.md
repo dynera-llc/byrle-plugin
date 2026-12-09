@@ -1,5 +1,3 @@
-![Byrle lantern icon](assets/icon.png)
-
 # Byrle
 
 Byrle is the AI keeper of your [Cellaronomy](https://cellaronomy.com) wine cellar. This plugin teaches
@@ -47,23 +45,6 @@ claude --plugin-dir ./byrle-plugin
 Then connect Cellaronomy from your app's connector settings and sign in when prompted. You grant
 read access, or read and write access if you want Byrle to change your cellar for you. Disconnecting
 the connector at any time stops access immediately.
-
-## Screenshots
-
-Claude choosing a bottle for a dinner from what is actually on hand:
-
-![Claude comparing three bottles from the user's cellar and recommending one for a ribeye dinner](assets/screenshot-choose-a-bottle.png)
-
-Finding exactly where a bottle is stored:
-
-![Claude answering where a specific Barolo is stored, with a Cellaronomy search result card](assets/screenshot-find-a-bottle.png)
-
-Adding a bottle with researched details, for the user to confirm:
-
-![Claude adding twelve bottles of a Napa Cabernet with region, grape, drinking window and critic score filled in, and a pending-confirmation card](assets/screenshot-add-a-bottle.png)
-
-These screenshots show Claude using a Cellaronomy cellar through the Cellaronomy connector; the
-bottle names and quantities come from a test collection.
 
 ## Examples
 
