@@ -5,6 +5,11 @@ All notable changes to the Byrle plugin are documented here. Versions follow sem
 `.claude-plugin/`; changes elsewhere (CI, README wording, repository housekeeping) leave it unchanged.
 Every version bump gets a matching signed tag `vX.Y.Z` and a GitHub release, created when the version is pushed.
 
+## [1.1.6] - 2026-12-09
+
+- Repository housekeeping: the published repository no longer includes the CI workflow or `.gitignore`, so it holds
+  only the plugin's own Markdown, JSON, and license files. No change to skill behavior or the connector.
+
 ## [1.1.5] - 2026-12-09
 
 - Removes the `assets/` folder (the icon and three screenshots used only by the README) and the README's image lines.

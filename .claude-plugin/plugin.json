@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "byrle",
   "displayName": "Byrle",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "description": "Byrle is the AI keeper of your Cellaronomy wine cellar. Requires a Cellaronomy account. Find bottles, decide what to drink, record cellar activity, enrich and curate your collection, and plan purchases — all against your own data.",
   "author": {
     "name": "Dynera LLC",
