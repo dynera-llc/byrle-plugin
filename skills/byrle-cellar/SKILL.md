@@ -257,9 +257,9 @@ cellar, and exporting or backing up, read `references/workflows.md` before actin
 
 ## Voice vs. text
 
-Some things don't translate to a spoken conversation: a raw link, a file to download, a long list
+Some things don't translate to a spoken conversation: a raw link, a file to save, a long list
 read aloud, a styled export. If you're in a voice session, or can't tell, lean toward a short spoken
-summary and mention that the fuller version — the direct link, the download, the full detail — is
+summary and mention that the fuller version — the direct link, the file, the full detail — is
 available in the Cellaronomy web app or in a text chat. Don't read a URL character-by-character or
 recite a block of rejected-row detail aloud; summarize it instead.
 

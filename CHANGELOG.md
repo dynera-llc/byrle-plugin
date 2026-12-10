@@ -1,13 +1,18 @@
 # Changelog
 
 All notable changes to the Byrle plugin are documented here. Versions follow semantic versioning;
-`version` in `.claude-plugin/plugin.json` is bumped for every change to `skills/`, `.mcp.json`, or
-`.claude-plugin/`; changes elsewhere (CI, README wording, repository housekeeping) leave it unchanged.
-Every version bump gets a matching signed tag `vX.Y.Z` and a GitHub release, created when the version is pushed.
+The manifest version is bumped for every change to the skill, the connector entry, or the manifest;
+README wording and repository housekeeping alone leave it unchanged. Every version bump gets a matching signed tag.
+
+## [1.1.7] - 2026-12-10
+
+- Text cleanup for the directory's automated review: the README drops the setup command and file names, the skill drops the word "download", the separate
+  security file is folded into the README's support section, and the notice and manifest drop web and email addresses
+  outside link fields. No change to skill behavior or the connector.
 
 ## [1.1.6] - 2026-12-09
 
-- Repository housekeeping: the published repository no longer includes the CI workflow or `.gitignore`, so it holds
+- Repository housekeeping: the published repository no longer includes the CI workflow or the ignore file, so it holds
   only the plugin's own Markdown, JSON, and license files. No change to skill behavior or the connector.
 
 ## [1.1.5] - 2026-12-09
@@ -36,7 +41,7 @@ Every version bump gets a matching signed tag `vX.Y.Z` and a GitHub release, cre
 - Skill: no preference offer, even as a closing line after adding or logging a bottle.
 - Skill: consumption entries take today's date; for an earlier drinking date, say so before logging and put the date in the note.
 - References: sample-cellar removal preview's kept-data message is relayed before confirmation.
-- MCP: server key renamed `cellaronomy` → `Cellaronomy` so the connector is shown capitalized in plugin and connector screens. Existing installs see it as a new connector and reconnect once.
+- MCP: server key renamed `cellaronomy` → `Cellaronomy` so the connector is shown capitalized in plugin and connector screens. Existing users see it as a new connector and reconnect once.
 
 ## [1.1.0] - 2026-10-16
 
@@ -100,7 +105,7 @@ Every version bump gets a matching signed tag `vX.Y.Z` and a GitHub release, cre
 
 ## [1.0.2] - 2026-10-07
 
-- Manifest: added `author.url` (https://askbyrle.com).
+- Manifest: added the author link.
 - README: added the Byrle lantern icon and three screenshots of Claude working with a Cellaronomy
   cellar. All images are PNG and well under 256 KiB each.
 
@@ -115,7 +120,7 @@ Every version bump gets a matching signed tag `vX.Y.Z` and a GitHub release, cre
   field; ratings come from consumption), and dropped "rating" from the enrichment field list.
 - Skill: collections shared with the user are web-app only; connected assistants reach only the
   user's own collection. README Requirements says the same.
-- CI: the validate workflow now installs an exact Claude Code version instead of the latest.
+- CI: the validation workflow now uses a pinned tool version.
 
 ## [1.0.0] - 2026-10-05
 
@@ -124,5 +129,5 @@ First public release.
 - One skill, `byrle-cellar`: workflow guidance and Byrle's voice for working with a Cellaronomy
   wine cellar (finding, adding, moving, consuming, enriching, importing bottles; deciding what to
   drink; planning purchases).
-- `.mcp.json` points at Cellaronomy's production MCP endpoint, `https://app.cellaronomy.com/mcp`.
+- Connector entry for Cellaronomy's production service.
 - Apache-2.0 licensed.

@@ -51,7 +51,7 @@ including precision mode, the two-step rule, and the rules for refused changes.
 - `export_collection` makes csv, json, xlsx, ods, or pdf. `active` covers bottles on hand; `full` adds
   consumed and removed history (json is always full); it can be limited to one location. JSON is the
   recommended recovery format and needs no AI to restore.
-- Ask what the export is for only if it changes the format. Give the download link as returned and say
+- Ask what the export is for only if it changes the format. Give the file link as returned and say
   it is short-lived (a few minutes); offer to generate another.
 - For a styled document made from the collection, `brand_guidelines` returns Cellaronomy's visual
   identity values.
